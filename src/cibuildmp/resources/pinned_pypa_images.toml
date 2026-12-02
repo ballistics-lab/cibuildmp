@@ -27,55 +27,55 @@
 # comment, exactly as upstream writes them, so a bump is visibly a bump.
 
 [x86_64]
-manylinux2014 = "quay.io/pypa/manylinux2014_x86_64@sha256:8a79ff36ce155d8f242dc8013d73c5e8bbe937defb15de7d7afb342c1ab537f4"  # 2026.11.21-1
-manylinux_2_28 = "quay.io/pypa/manylinux_2_28_x86_64@sha256:55a36963bc0504cdf004011001c1072306402f0b8b83be5a5eba7068f93eec53"  # 2026.11.21-1
-manylinux_2_34 = "quay.io/pypa/manylinux_2_34_x86_64@sha256:994ad4b59d4eb3be4b84f177b001ef8d5fea57b81e83b4f9171dfcc4a6d6bdee"  # 2026.11.21-1
-musllinux_1_2 = "quay.io/pypa/musllinux_1_2_x86_64@sha256:43f81b5440015302cd0b0671d3d05d1961a2a0995cb7ff3d1725ce62990498a8"  # 2026.11.21-1
+manylinux2014 = "quay.io/pypa/manylinux2014_x86_64@sha256:e41a4e96b1e908740d0664bcaba34455a81c7219f0c0b3e093abdc058a52f551"  # 2026.12.01-1
+manylinux_2_28 = "quay.io/pypa/manylinux_2_28_x86_64@sha256:13fcfc34ebda190dc5781b8abef30bb4ebd41b947cc9e48af93a21ce73492fd4"  # 2026.12.01-1
+manylinux_2_34 = "quay.io/pypa/manylinux_2_34_x86_64@sha256:c5d05c480c5f1ba66da5b5efce59724e6f772e7263de45c59ceff0aff3e1de19"  # 2026.12.01-1
+musllinux_1_2 = "quay.io/pypa/musllinux_1_2_x86_64@sha256:768c7a7384e68316a93827a8a6dc15171c6688d25638cd85ab899fff9819d415"  # 2026.12.01-1
 
 [i686]
-manylinux2014 = "quay.io/pypa/manylinux2014_i686@sha256:51440700ad7a993415ae2f73981a99a65fb3159448f0e8d2bf4e76a8bbe97319"  # 2026.11.21-1
-manylinux_2_28 = "quay.io/pypa/manylinux_2_28_i686@sha256:174cd550e7ab3af902b837b48d4c87e6b969c18758a5480a63f90af673a5c1e8"  # 2026.11.21-1
-manylinux_2_34 = "quay.io/pypa/manylinux_2_34_i686@sha256:2cebb6c132437b5b183c164fc70b77b800e09bb1b80827794da69c18f942dec5"  # 2026.11.21-1
-musllinux_1_2 = "quay.io/pypa/musllinux_1_2_i686@sha256:0a6d0bdb934c541ce76a0469a4274f129da0e5828873460d6d803d98f952169c"  # 2026.11.21-1
+manylinux2014 = "quay.io/pypa/manylinux2014_i686@sha256:1aafd1c217297096e82ed66cb58158cd643c93175f8cc234221824a27045f3e9"  # 2026.12.01-1
+manylinux_2_28 = "quay.io/pypa/manylinux_2_28_i686@sha256:2ac5c86afdf853026c3e5be4e130b285b47fdd3ea97fd0d6c5359db3eed6ef97"  # 2026.12.01-1
+manylinux_2_34 = "quay.io/pypa/manylinux_2_34_i686@sha256:97e7097a70f097e0c7ac10470d896a941d9cae793d1dfa778bccc4415138030b"  # 2026.12.01-1
+musllinux_1_2 = "quay.io/pypa/musllinux_1_2_i686@sha256:49c4e3805db0fd8dada240bcc25ed276756b125533e92a3330bae368848b17c7"  # 2026.12.01-1
 
 [aarch64]
-manylinux2014 = "quay.io/pypa/manylinux2014_aarch64@sha256:382236bfd11d86894d9792a6fa5286190b8dd3d075a7032284e123c288711e4f"  # 2026.11.21-1
-manylinux_2_28 = "quay.io/pypa/manylinux_2_28_aarch64@sha256:126d9eea9d6b1717f3e17b2b3ac51da04ef159a5f935dac36fe92d621dc8f246"  # 2026.11.21-1
-manylinux_2_34 = "quay.io/pypa/manylinux_2_34_aarch64@sha256:2027d9b991e2e9f87541b78d8dd28968984f82796b08449890ac04aaf2ae044f"  # 2026.11.21-1
-musllinux_1_2 = "quay.io/pypa/musllinux_1_2_aarch64@sha256:83734eadb0172f639c75221229f42298568e63ea74e6d827ee3f91fb3a17e5b3"  # 2026.11.21-1
+manylinux2014 = "quay.io/pypa/manylinux2014_aarch64@sha256:d89ab181c09f5a25372e3c4afa0e2d08e17f0a9feb5d94d94194b5fd9f5dcace"  # 2026.12.01-1
+manylinux_2_28 = "quay.io/pypa/manylinux_2_28_aarch64@sha256:05d90f7f4d0ebc1992532a5da93eaf1e513356ce6c43eed885faf773e41583d5"  # 2026.12.01-1
+manylinux_2_34 = "quay.io/pypa/manylinux_2_34_aarch64@sha256:727834d2b8a5093cbd36a1c44e5aabcf96c1f5a9a058761bdd8abfdc09a6744e"  # 2026.12.01-1
+musllinux_1_2 = "quay.io/pypa/musllinux_1_2_aarch64@sha256:10269d5a4c640d52cf88cc490a7ca5d352060a6533cbf12d0ca961f78674164e"  # 2026.12.01-1
 
 [ppc64le]
-manylinux2014 = "quay.io/pypa/manylinux2014_ppc64le@sha256:15decec76c504f504a7a8d46a2078fd8b61cb34fc24b5bd2579f6d2be563262f"  # 2026.11.21-1
-manylinux_2_28 = "quay.io/pypa/manylinux_2_28_ppc64le@sha256:e569e94582043905a18777fe5c92dae1d41d49725c2fe84d225dad5b81ec794c"  # 2026.11.21-1
-manylinux_2_34 = "quay.io/pypa/manylinux_2_34_ppc64le@sha256:36782e170ef5eb8cfb005a19d044d63ef023d575104fc283f5a603d914f4eea0"  # 2026.11.21-1
-musllinux_1_2 = "quay.io/pypa/musllinux_1_2_ppc64le@sha256:12b4b6350a8dd265ecc9849c8eeb0414e355838eb78c755ba70fc0a049c01407"  # 2026.11.21-1
+manylinux2014 = "quay.io/pypa/manylinux2014_ppc64le@sha256:4c5c4bae3026ae672d8943356a8ac98e8358fff270bc80592899a564525443f5"  # 2026.12.01-1
+manylinux_2_28 = "quay.io/pypa/manylinux_2_28_ppc64le@sha256:9fc6e09dd422a0be2a058ffc700683a8a8a8ff90413746b8c76f5ec8017865a4"  # 2026.12.01-1
+manylinux_2_34 = "quay.io/pypa/manylinux_2_34_ppc64le@sha256:7a127f13f2d4a6bb3a2c15de4e8d187863550289daa962291d53ac71f5bc53dd"  # 2026.12.01-1
+musllinux_1_2 = "quay.io/pypa/musllinux_1_2_ppc64le@sha256:109b82b56d437452e05cf8acc7e284cf1f50cf736387fd4af92c4d494283fab0"  # 2026.12.01-1
 
 [s390x]
-manylinux2014 = "quay.io/pypa/manylinux2014_s390x@sha256:2ef1bb0f6d849e6488a574442233322a886af7bf5ff3e397856ecf560f71e44d"  # 2026.11.21-1
-manylinux_2_28 = "quay.io/pypa/manylinux_2_28_s390x@sha256:1d328825386af3fd1183e8e20525e44c6436597dacdbcb154cc69e3574781729"  # 2026.11.21-1
-manylinux_2_34 = "quay.io/pypa/manylinux_2_34_s390x@sha256:a84004146edc0f56da87afacb10d06dff783edcf424b8af8694f46ef8164a879"  # 2026.11.21-1
-musllinux_1_2 = "quay.io/pypa/musllinux_1_2_s390x@sha256:9c5c555832706b53d2e0b63d134e4d7343e2bdd54b0bc86d0e02f19115f221b3"  # 2026.11.21-1
+manylinux2014 = "quay.io/pypa/manylinux2014_s390x@sha256:103de038047a1d84f8fc79ba549fbd0b2e044ea373e7c127a0266d162179f28c"  # 2026.12.01-1
+manylinux_2_28 = "quay.io/pypa/manylinux_2_28_s390x@sha256:1879140cdae1a112c73d23cd9dde8c453171507e933b0006ade4c70e14ab5da2"  # 2026.12.01-1
+manylinux_2_34 = "quay.io/pypa/manylinux_2_34_s390x@sha256:97c09271e6ee9b59836e93188b6409a6020d45df665bb54982abaa14dc5039e7"  # 2026.12.01-1
+musllinux_1_2 = "quay.io/pypa/musllinux_1_2_s390x@sha256:ca357146db07854d9c196c7c66fd1f5ac6079554a780fa63c8ab6fd065e2571f"  # 2026.12.01-1
 
 [pypy_x86_64]
-manylinux2014 = "quay.io/pypa/manylinux2014_x86_64@sha256:8a79ff36ce155d8f242dc8013d73c5e8bbe937defb15de7d7afb342c1ab537f4"  # 2026.11.21-1
-manylinux_2_28 = "quay.io/pypa/manylinux_2_28_x86_64@sha256:55a36963bc0504cdf004011001c1072306402f0b8b83be5a5eba7068f93eec53"  # 2026.11.21-1
-manylinux_2_34 = "quay.io/pypa/manylinux_2_34_x86_64@sha256:994ad4b59d4eb3be4b84f177b001ef8d5fea57b81e83b4f9171dfcc4a6d6bdee"  # 2026.11.21-1
+manylinux2014 = "quay.io/pypa/manylinux2014_x86_64@sha256:e41a4e96b1e908740d0664bcaba34455a81c7219f0c0b3e093abdc058a52f551"  # 2026.12.01-1
+manylinux_2_28 = "quay.io/pypa/manylinux_2_28_x86_64@sha256:13fcfc34ebda190dc5781b8abef30bb4ebd41b947cc9e48af93a21ce73492fd4"  # 2026.12.01-1
+manylinux_2_34 = "quay.io/pypa/manylinux_2_34_x86_64@sha256:c5d05c480c5f1ba66da5b5efce59724e6f772e7263de45c59ceff0aff3e1de19"  # 2026.12.01-1
 
 [pypy_i686]
-manylinux2014 = "quay.io/pypa/manylinux2014_i686@sha256:51440700ad7a993415ae2f73981a99a65fb3159448f0e8d2bf4e76a8bbe97319"  # 2026.11.21-1
-manylinux_2_28 = "quay.io/pypa/manylinux_2_28_i686@sha256:174cd550e7ab3af902b837b48d4c87e6b969c18758a5480a63f90af673a5c1e8"  # 2026.11.21-1
-manylinux_2_34 = "quay.io/pypa/manylinux_2_34_i686@sha256:2cebb6c132437b5b183c164fc70b77b800e09bb1b80827794da69c18f942dec5"  # 2026.11.21-1
+manylinux2014 = "quay.io/pypa/manylinux2014_i686@sha256:1aafd1c217297096e82ed66cb58158cd643c93175f8cc234221824a27045f3e9"  # 2026.12.01-1
+manylinux_2_28 = "quay.io/pypa/manylinux_2_28_i686@sha256:2ac5c86afdf853026c3e5be4e130b285b47fdd3ea97fd0d6c5359db3eed6ef97"  # 2026.12.01-1
+manylinux_2_34 = "quay.io/pypa/manylinux_2_34_i686@sha256:97e7097a70f097e0c7ac10470d896a941d9cae793d1dfa778bccc4415138030b"  # 2026.12.01-1
 
 [pypy_aarch64]
-manylinux2014 = "quay.io/pypa/manylinux2014_aarch64@sha256:382236bfd11d86894d9792a6fa5286190b8dd3d075a7032284e123c288711e4f"  # 2026.11.21-1
-manylinux_2_28 = "quay.io/pypa/manylinux_2_28_aarch64@sha256:126d9eea9d6b1717f3e17b2b3ac51da04ef159a5f935dac36fe92d621dc8f246"  # 2026.11.21-1
-manylinux_2_34 = "quay.io/pypa/manylinux_2_34_aarch64@sha256:2027d9b991e2e9f87541b78d8dd28968984f82796b08449890ac04aaf2ae044f"  # 2026.11.21-1
+manylinux2014 = "quay.io/pypa/manylinux2014_aarch64@sha256:d89ab181c09f5a25372e3c4afa0e2d08e17f0a9feb5d94d94194b5fd9f5dcace"  # 2026.12.01-1
+manylinux_2_28 = "quay.io/pypa/manylinux_2_28_aarch64@sha256:05d90f7f4d0ebc1992532a5da93eaf1e513356ce6c43eed885faf773e41583d5"  # 2026.12.01-1
+manylinux_2_34 = "quay.io/pypa/manylinux_2_34_aarch64@sha256:727834d2b8a5093cbd36a1c44e5aabcf96c1f5a9a058761bdd8abfdc09a6744e"  # 2026.12.01-1
 
 [armv7l]
-manylinux_2_31 = "quay.io/pypa/manylinux_2_31_armv7l@sha256:ecb0b7cd6db693d46a399226fd93cfd0d01d0dfbf9c65a8d5a0f6821767178fe"  # 2026.11.21-1
-manylinux_2_35 = "quay.io/pypa/manylinux_2_35_armv7l@sha256:3a74dd7fd776f53cee4211a0860263240028c59f091fedac7dd30c7de2287343"  # 2026.11.21-1
-musllinux_1_2 = "quay.io/pypa/musllinux_1_2_armv7l@sha256:cceca74205a4276294d0890a2ad2e3680431ab64b89a6e1f5fca82eb6a7df86c"  # 2026.11.21-1
+manylinux_2_31 = "quay.io/pypa/manylinux_2_31_armv7l@sha256:527d76608d36a13d01acead20ec566a2b0c3d033c5f4071039dafbf16000c508"  # 2026.12.01-1
+manylinux_2_35 = "quay.io/pypa/manylinux_2_35_armv7l@sha256:a6cb3a5ee9de9416053809341fe2ab4e7259b995bbe7cfc16d49633aab9d1570"  # 2026.12.01-1
+musllinux_1_2 = "quay.io/pypa/musllinux_1_2_armv7l@sha256:51e62bbb4b6ae64b12ea1fca47fef1e4a6b04e9cafbd6475e1966fcb93bc2ace"  # 2026.12.01-1
 
 [riscv64]
-manylinux_2_39 = "quay.io/pypa/manylinux_2_39_riscv64@sha256:848e318264954170a7fd2b1734db60cfe5f0ea8d66fc8b9d776052777d0ede7f"  # 2026.11.21-1
-musllinux_1_2 = "quay.io/pypa/musllinux_1_2_riscv64@sha256:890e72e6f2a9956a09ecc574bce14b8d6ef2f4f66764491260effb716db1e2d9"  # 2026.11.21-1
+manylinux_2_39 = "quay.io/pypa/manylinux_2_39_riscv64@sha256:80246f3861321fd8527ee8cb9a1fb652c48d0d2a5df46eb66178a6e7e7116afa"  # 2026.12.01-1
+musllinux_1_2 = "quay.io/pypa/musllinux_1_2_riscv64@sha256:f53cef6afac468ec11bb098c7c526a7bbf5ddf15dd53f16765fad1b345ae103f"  # 2026.12.01-1
