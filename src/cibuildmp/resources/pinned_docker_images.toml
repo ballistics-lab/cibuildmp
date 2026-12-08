@@ -133,33 +133,33 @@
 [image_group]
 
 # ── unix -- one native image per (arch, libc floor), identity-keyed ────
-manylinux_2_28_x86_64 = "quay.io/pypa/manylinux_2_28_x86_64@sha256:13fcfc34ebda190dc5781b8abef30bb4ebd41b947cc9e48af93a21ce73492fd4"
-musllinux_1_2_x86_64 = "quay.io/pypa/musllinux_1_2_x86_64@sha256:768c7a7384e68316a93827a8a6dc15171c6688d25638cd85ab899fff9819d415"
+manylinux_2_28_x86_64 = "quay.io/pypa/manylinux_2_28_x86_64@sha256:7b5703aadd717d6713068e4b088f2112377b303ca887904d560361a1d1e753ad"
+musllinux_1_2_x86_64 = "quay.io/pypa/musllinux_1_2_x86_64@sha256:b86c67515cc2f46a3b626bc449bc206ac0915ba2db7f419bec900fc3ebc90d9e"
 
-manylinux_2_28_i686 = "quay.io/pypa/manylinux_2_28_i686@sha256:2ac5c86afdf853026c3e5be4e130b285b47fdd3ea97fd0d6c5359db3eed6ef97"
-musllinux_1_2_i686 = "quay.io/pypa/musllinux_1_2_i686@sha256:49c4e3805db0fd8dada240bcc25ed276756b125533e92a3330bae368848b17c7"
+manylinux_2_28_i686 = "quay.io/pypa/manylinux_2_28_i686@sha256:30c6e0e36bca866a66c5ee8d80874ef47b6886b197ecd98317758bdc4ba85a5e"
+musllinux_1_2_i686 = "quay.io/pypa/musllinux_1_2_i686@sha256:af485cb8c5082199d0a0bd5ae9657be58c9db435e38ba6b347525321af92a46a"
 
-manylinux_2_28_aarch64 = "quay.io/pypa/manylinux_2_28_aarch64@sha256:05d90f7f4d0ebc1992532a5da93eaf1e513356ce6c43eed885faf773e41583d5"
-musllinux_1_2_aarch64 = "quay.io/pypa/musllinux_1_2_aarch64@sha256:10269d5a4c640d52cf88cc490a7ca5d352060a6533cbf12d0ca961f78674164e"
+manylinux_2_28_aarch64 = "quay.io/pypa/manylinux_2_28_aarch64@sha256:ad6bdfde3385d3777b359fa9a6e54a952336271dd0a96f428b62e09c9aaf853b"
+musllinux_1_2_aarch64 = "quay.io/pypa/musllinux_1_2_aarch64@sha256:b582ef36d3ca014bc99ffde038e9892928e806cbf3338b85b0360c59b7bb0ab4"
 
-manylinux_2_28_ppc64le = "quay.io/pypa/manylinux_2_28_ppc64le@sha256:9fc6e09dd422a0be2a058ffc700683a8a8a8ff90413746b8c76f5ec8017865a4"
-musllinux_1_2_ppc64le = "quay.io/pypa/musllinux_1_2_ppc64le@sha256:109b82b56d437452e05cf8acc7e284cf1f50cf736387fd4af92c4d494283fab0"
+manylinux_2_28_ppc64le = "quay.io/pypa/manylinux_2_28_ppc64le@sha256:6800744c821cf3d7e5875258036e5e50e44156d2c2e1b8d9f4bba96345664727"
+musllinux_1_2_ppc64le = "quay.io/pypa/musllinux_1_2_ppc64le@sha256:e41cf22662d404d43425af9ea4679a16f595c2d957e56998d7f0230d747185a9"
 
-manylinux_2_28_s390x = "quay.io/pypa/manylinux_2_28_s390x@sha256:1879140cdae1a112c73d23cd9dde8c453171507e933b0006ade4c70e14ab5da2"
-musllinux_1_2_s390x = "quay.io/pypa/musllinux_1_2_s390x@sha256:ca357146db07854d9c196c7c66fd1f5ac6079554a780fa63c8ab6fd065e2571f"
+manylinux_2_28_s390x = "quay.io/pypa/manylinux_2_28_s390x@sha256:2c854660975f31171049c0774db5d65a197299834fdb795b91432e6c3ce42762"
+musllinux_1_2_s390x = "quay.io/pypa/musllinux_1_2_s390x@sha256:dcdc2e3a07fe4075d2c1b9193de665c9d582f713ee9e942ca03494218e0f4ad7"
 
 # armv7l's manylinux line starts at `_2_31` upstream (Ubuntu 20.04/apt,
 # unlike the AlmaLinux 8/dnf `_2_28` images) -- `_2_31` is the lower,
 # more compatible of the two floors pypa offers, and cibuildwheel makes
 # the same default choice.
-manylinux_2_31_armv7l = "quay.io/pypa/manylinux_2_31_armv7l@sha256:527d76608d36a13d01acead20ec566a2b0c3d033c5f4071039dafbf16000c508"
-musllinux_1_2_armv7l = "quay.io/pypa/musllinux_1_2_armv7l@sha256:51e62bbb4b6ae64b12ea1fca47fef1e4a6b04e9cafbd6475e1966fcb93bc2ace"
+manylinux_2_31_armv7l = "quay.io/pypa/manylinux_2_31_armv7l@sha256:f0531e94edcbcf47891462cc4cfe698672d98e41b51aa6873c10feaf67e9a9f5"
+musllinux_1_2_armv7l = "quay.io/pypa/musllinux_1_2_armv7l@sha256:24235747924b534385db06801e52b27f6f2c893a6e174027c3d885b4cf976c9f"
 
 # riscv64 is the newest arch upstream and carries the highest floor:
 # `manylinux_2_39` (Rocky Linux 10/dnf) is the only manylinux image pypa
 # publishes for it.
-manylinux_2_39_riscv64 = "quay.io/pypa/manylinux_2_39_riscv64@sha256:80246f3861321fd8527ee8cb9a1fb652c48d0d2a5df46eb66178a6e7e7116afa"
-musllinux_1_2_riscv64 = "quay.io/pypa/musllinux_1_2_riscv64@sha256:f53cef6afac468ec11bb098c7c526a7bbf5ddf15dd53f16765fad1b345ae103f"
+manylinux_2_39_riscv64 = "quay.io/pypa/manylinux_2_39_riscv64@sha256:d92d14f73722d1866e0cb5753f8dea168a2508b5efeab9f3e9b74f5e5448d200"
+musllinux_1_2_riscv64 = "quay.io/pypa/musllinux_1_2_riscv64@sha256:a8e0967471c19412957c0ca26cdec9950f51f76096543e7ab15c84c8ce0ec1b2"
 
 # mipsel is cibuildmp's own architecture, not one of cibuildwheel's
 # seven, and the one documented exception to record 0043's model: pypa
